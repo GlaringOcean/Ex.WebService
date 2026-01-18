@@ -1,6 +1,6 @@
 # Tugas Web Service - RESTful API
 
-**Nama:** Farrel Revan GErald, Thalib  
+**Nama:** Farrel Revan Gerald, Thalib  
 **NIM:** 2702261782
 **MatKul:** Automation Testing
 
