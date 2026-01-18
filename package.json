@@ -1,0 +1,12 @@
+{
+  "name": "webservice",
+  "version": "1.0.0",
+  "description": "RESTful API sederhana untuk tugas Automation Testing",
+  "main": "webservice.js",
+  "scripts": {
+    "start": "node webservice.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
